@@ -44,7 +44,7 @@ Logon用于新用户注册，Login用于用户登录验证，getUserInfo用于�
 </dependency>
 ```
 
-定义存储User信息的实体UserEntity
+定义存储User信息的实体UserEntity：
 ```java
 @Entity
 @Table(name = "T_User")
@@ -101,7 +101,7 @@ public class UserEntity {
   }
 }
 ```
-在CodeFist模式下，会在数据库中自动创建T_User表与此实体映射，id通过@GeneratedValue(strategy = GenerationType.AUTO)标记为自增长字段
+在CodeFist模式下，会在数据库中自动创建T_User表与此实体映射，id通过@GeneratedValue(strategy = GenerationType.AUTO)标记为自增长字段。
 
 然后我们继承JPA的PagingAndSortingRepository来实现ORM操作：
 ```java
@@ -117,3 +117,12 @@ public interface UserRepository extends PagingAndSortingRepository<UserEntity, L
 ### ServiceComb Java Chassis微服务配置
 ServiceComb Java Chassis微服务的所有配置都在microservice.yaml中，主要包括ServiceCenter（服务注册&发现）地址，Rest Provider发布地址以及治理策略等。
 
+### 相关资料
+1. Spring Boot中的JPA示例：
+  https://spring.io/guides/gs/accessing-data-jpa/
+2. 在Spring Boot中使用ServiceComb:
+  http://servicecomb.incubator.apache.org/cn/users/use-servicecomb-in-spring-boot/
+3. ServiceComb Java Chassis微服务配置：
+  http://servicecomb.incubator.apache.org/cn/users/service-definition/
+  http://servicecomb.incubator.apache.org/cn/users/service-configurations/
+  http://servicecomb.incubator.apache.org/cn/users/communicate-protocol/
