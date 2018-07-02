@@ -27,3 +27,6 @@ B. 购房交易
 - Step4 ：通过支付服务请求扣减定金账号内的定金，以及银行扣剩下的尾款；
 
 最后两个步骤需要保证事务一致性，其中Step4包含两个扣款操作。
+
+## 参考
+[轻松微服务系列：从一键构建微服务和DDD设计开始](http://servicecomb.incubator.apache.org/cn/docs/easy-build-microservice-system-part-I/)
