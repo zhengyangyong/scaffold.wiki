@@ -7,7 +7,7 @@
 ## 业务流程
 用户前来购买购买产品（房产），首先需要登记用户信息，并缴纳一定数量的定金，待交易当日，挑选心仪的产品（房产），支付尾款，完成交易。
 ## 服务拆分
-![系统构成](https://github.com/zhengyangyong/scaffold/blob/master/system-components.png)
+![系统构成](https://github.com/zhengyangyong/scaffold/blob/master/wiki/system-components.png)
 
 1. 前端UI服务：用户交互界面；
 2. Edge服务：很多时候也被称为API网关（API Gateway），负责集中认证、动态路由等等；
